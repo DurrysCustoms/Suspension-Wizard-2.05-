@@ -1,0 +1,18 @@
+SUSPENSION WIZARD TERMS AND CONDITIONS
+Durrys Customs
+
+Free release and open-source licence
+
+Durrys Customs provides this release of Suspension Wizard and its Fusion add-in free of charge. The MIT licence in the accompanying LICENSE file governs the software and associated documentation. These terms do not restrict the permissions granted by that licence. The licence grants no trademark rights in the Durrys Customs name or logo.
+
+Use at your own risk
+
+Suspension Wizard is a geometry and design assistance tool. Its results depend on the measurements, assumptions and settings supplied. Verify the inputs and results independently and obtain qualified engineering review before relying on them for fabrication, vehicle modification, testing or use. You are responsible for your design decisions and actions based on the software's output, and for checking vehicle safety and applicable requirements.
+
+Disclaimer and limitation of liability
+
+To the maximum extent permitted by law, the software is provided "as is" and without express or implied warranties, including as to accuracy, reliability or fitness for a particular purpose. To that same extent, Durrys Customs and the contributors exclude liability for claims, losses, damage or injury arising out of or relating to use of the software, inability to use it, or reliance on its output.
+
+Rights protected by law
+
+Nothing in these terms excludes, restricts or modifies any right, guarantee, remedy or liability that cannot lawfully be excluded, restricted or modified. This includes protections under the Australian Consumer Law where it applies.
